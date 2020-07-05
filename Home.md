@@ -97,3 +97,107 @@ https://api.tasqinc.com/v1/<resource-name>
 **DELETE**
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_delete_id.png" alt="Tasq Icon" />
+
+<br />
+
+## /tickets
+
+<br />
+
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tickets.png" alt="Tasq Icon" />
+<br />
+
+**POST**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_post.png" alt="Tasq Icon" />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_get.png" alt="Tasq Icon" />
+
+<br />
+
+### /tickets/{id}
+
+<br />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_get_id.png" alt="Tasq Icon" />
+
+**DELETE**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_delete_id.png" alt="Tasq Icon" />
+
+**PUT**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_put_id.png" alt="Tasq Icon" />
+
+<br />
+
+## /users
+
+<br />
+
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_users.png" alt="Tasq Icon" />
+<br />
+
+**POST**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_post.png" alt="Tasq Icon" />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get.png" alt="Tasq Icon" />
+
+<br />
+
+### /users/{user}
+
+<br />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get_id.png" alt="Tasq Icon" />
+
+**PUT**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_put_id.png" alt="Tasq Icon" />
+
+<br />
+
+## /workflows
+
+<br />
+
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_workflows.png" alt="Tasq Icon" />
+<br />
+
+**POST**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_post.png" alt="Tasq Icon" />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get.png" alt="Tasq Icon" />
+
+<br />
+
+### /workflows/{id}
+
+<br />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get_id.png" alt="Tasq Icon" />
+
+**PUT**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_put_id.png" alt="Tasq Icon" />
+
+**DELETE**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_delete_id.png" alt="Tasq Icon" />
