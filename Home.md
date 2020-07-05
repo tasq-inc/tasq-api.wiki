@@ -27,6 +27,8 @@ https://api.tasqinc.com/v1/<resource-name>
 * **[/users](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/workflows](https://github.com/tasq-inc/tasq-api/wiki)**
 
+<br />
+<br />
 
 ## Authentication and authorization
 You can create a personal access token and use it in place of a password when performing operations over HTTPS with Tasq using the API
@@ -42,7 +44,7 @@ You can create a personal access token and use it in place of a password when pe
 ### Headers
 Please provide your personal access token in the header for each REST request:
 ```authorization: <TOKEN>```
-
+<br />
 <br />
 
 ## /responses
