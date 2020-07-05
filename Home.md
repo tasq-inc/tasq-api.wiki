@@ -30,7 +30,7 @@ https://api.tasqinc.com/v1/<resource-name>
 <br />
 
 ## Authentication and authorization
-You can create a personal access token and use it in place of a password when performing operations over HTTPS with Tasq using the API
+You can create an API access token and use it in place of a password when performing operations over HTTPS with Tasq using the API
 
 ### Creating a token
 1. Login to {OPERATOR}.tasqinc.com.
