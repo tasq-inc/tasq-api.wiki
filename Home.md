@@ -28,4 +28,4 @@ https://api.tasqinc.com/v1/<resource-name>
 * **[/workflows](https://github.com/tasq-inc/tasq-api/wiki)**
 
 Responses api
-<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/responses_endpoint_image.png" alt="Tasq Icon" />
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/responses_endpoint_image_small.png" alt="Tasq Icon" />
