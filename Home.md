@@ -35,13 +35,13 @@ You can create an API access token and use it in place of a password when perfor
 ### Creating a token
 1. Login to {OPERATOR}.tasqinc.com.
 2. In the upper-right corner of the Ops tab, select the gear icon.
-3. Scroll to the "Personal access tokens" section.
+3. Scroll to the "API access tokens" section.
 4. Click to "Generate token".
 5. Give your token a descriptive name.
 6. Click to copy the token to your clipboard. For security reasons, after you navigate off the page, you will not be able to see the token again.
 
 ### Headers
-Please provide your personal access token in the header for each REST request:
+Please provide your API access token in the header for each REST request:
 ```authorization: <TOKEN>```
 <br />
 <br />
