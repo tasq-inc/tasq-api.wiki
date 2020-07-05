@@ -2,8 +2,16 @@
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/tasq_wiki_icon.png" alt="Tasq Icon" />
 
 <br />
-**Tasq is a command line tool to easily handle events on file system modifications.**
- 
-Welcome to the Tasq wiki. Please choose your topic from the sidebar on the right.
+# tasq-api
+The Tasq REST API enables you to interact with Tasq programmatically. Use this API to build apps, script interactions with Tasq, or develop any other type of integration. This page documents the REST resources available in Tasq, including the HTTP response codes and example requests and responses.
+
+
+## Version and URI
+This documentation is for version 1 of the Tasq platform REST API, which is the latest version.
+
+The URIs for resources have the following structure:
+
+https://api.tasqinc.com/v1/<resource-name>
+
 
 
