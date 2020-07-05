@@ -1,8 +1,6 @@
 <br />
-<br />
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/tasq_wiki_icon.png" alt="Tasq Icon" />
 
-<br />
 <br />
 **Tasq is a command line tool to easily handle events on file system modifications.**
  
