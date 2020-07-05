@@ -29,7 +29,7 @@ https://api.tasqinc.com/v1/<resource-name>
 
 <br />
 
-### /responses
+## /responses
 
 <br />
 
@@ -65,7 +65,7 @@ https://api.tasqinc.com/v1/<resource-name>
 
 <br />
 
-### /tasqs
+## /tasqs
 
 <br />
 
