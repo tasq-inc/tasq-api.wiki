@@ -64,7 +64,7 @@ Please provide your API access token in the header for each REST request:
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get.png" alt="Tasq Icon" />
 
 <br />
-
+<br />
 ## /responses/{id}
 
 <br />
@@ -101,7 +101,7 @@ Please provide your API access token in the header for each REST request:
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get.png" alt="Tasq Icon" />
 
 <br />
-
+<br />
 ## /tasqs/{id}
 
 <br />
@@ -139,7 +139,7 @@ Please provide your API access token in the header for each REST request:
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_get.png" alt="Tasq Icon" />
 
 <br />
-
+<br />
 ## /tickets/{id}
 
 <br />
@@ -177,7 +177,7 @@ Please provide your API access token in the header for each REST request:
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get.png" alt="Tasq Icon" />
 
 <br />
-
+<br />
 ## /users/{user}
 
 <br />
@@ -211,7 +211,7 @@ Please provide your API access token in the header for each REST request:
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get.png" alt="Tasq Icon" />
 
 <br />
-
+<br />
 ## /workflows/{id}
 
 <br />
