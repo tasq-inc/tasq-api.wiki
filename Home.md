@@ -14,6 +14,7 @@ The URIs for resources have the following structure:
 https://api.tasqinc.com/v1/<resource-name>
 
 
+
 # Resources
 ### Authorization
 * **[Create auth token](https://github.com/tasq-inc/tasq-api/wiki/Authorization)**
@@ -25,3 +26,6 @@ https://api.tasqinc.com/v1/<resource-name>
 * **[/tickets](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/users](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/workflows](https://github.com/tasq-inc/tasq-api/wiki)**
+
+Responses api
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/responses_endpoint_image.jpg" alt="Tasq Icon" />
