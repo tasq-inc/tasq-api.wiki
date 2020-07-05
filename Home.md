@@ -46,6 +46,7 @@ Please provide your personal access token in the header for each REST request:
 ```authorization: <TOKEN>```
 <br />
 <br />
+<br />
 
 ## /responses
 
