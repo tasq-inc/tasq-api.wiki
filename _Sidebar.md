@@ -1,9 +1,8 @@
 **[API Reference](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[Create an auth token](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[Authorizing a request](https://github.com/tasq-inc/tasq-api/wiki)**
+* **[Authentication and authorization](#authentication-and-authorization)**
 
-* **[/responses](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[/tasqs](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[/tickets](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[/users](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[/workflows](https://github.com/tasq-inc/tasq-api/wiki)**
+* **[/responses](#responses)**
+* **[/tasqs](#tasqs)**
+* **[/tickets](#tickets)**
+* **[/users](#users)**
+* **[/workflows](#workflows)**
