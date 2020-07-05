@@ -2,6 +2,7 @@
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/tasq_wiki_icon.png" alt="Tasq Icon" />
 
 <br />
+
 # tasq-api
 The Tasq REST API enables you to interact with Tasq programmatically. Use this API to build apps, script interactions with Tasq, or develop any other type of integration. This page documents the REST resources available in Tasq, including the HTTP response codes and example requests and responses.
 
@@ -14,4 +15,4 @@ The URIs for resources have the following structure:
 https://api.tasqinc.com/v1/<resource-name>
 
 
-
+# Resources
