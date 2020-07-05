@@ -20,7 +20,7 @@ https://api.tasqinc.com/v1/<resource-name>
 * **[Authentication and authorization](#authentication-and-authorization)**
 
 ### Path
-* **[/responses](https://github.com/tasq-inc/tasq-api/wiki)**
+* **[/responses](#/responses)**
 * **[/tasqs](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/tickets](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/users](https://github.com/tasq-inc/tasq-api/wiki)**
