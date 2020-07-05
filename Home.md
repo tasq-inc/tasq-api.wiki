@@ -208,7 +208,7 @@ Please provide your API access token in the header for each REST request:
 
 **POST**
 
-<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_post.png" alt="Tasq Icon" />
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_post_fixed.png" alt="Tasq Icon" />
 
 **GET**
 
@@ -227,7 +227,7 @@ Please provide your API access token in the header for each REST request:
 
 **PUT**
 
-<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_put_id.png" alt="Tasq Icon" />
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_put_id_fixed.png" alt="Tasq Icon" />
 
 **DELETE**
 
