@@ -21,10 +21,10 @@ https://api.tasqinc.com/v1/<resource-name>
 
 ### Path
 * **[/responses](#responses)**
-* **[/tasqs](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[/tickets](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[/users](https://github.com/tasq-inc/tasq-api/wiki)**
-* **[/workflows](https://github.com/tasq-inc/tasq-api/wiki)**
+* **[/tasqs](#tasqs)**
+* **[/tickets](#tickets)**
+* **[/users](#users)**
+* **[/workflows](#workflows)**
 
 <br />
 <br />
