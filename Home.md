@@ -62,3 +62,38 @@ https://api.tasqinc.com/v1/<resource-name>
 **DELETE**
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_delete_id.png" alt="Tasq Icon" />
+
+<br />
+
+### /tasqs
+
+<br />
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tasqs.png" alt="Tasq Icon" />
+<br />
+
+**POST**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_post.png" alt="Tasq Icon" />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get.png" alt="Tasq Icon" />
+
+<br />
+
+### /tasqs/{id}
+
+<br />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get_id.png" alt="Tasq Icon" />
+
+**PUT**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_put_id.png" alt="Tasq Icon" />
+
+**DELETE**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_delete_id.png" alt="Tasq Icon" />
