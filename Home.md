@@ -28,7 +28,9 @@ https://api.tasqinc.com/v1/<resource-name>
 * **[/workflows](https://github.com/tasq-inc/tasq-api/wiki)**
 
 <br />
+
 ### /responses
+
 <br />
 
 
@@ -52,7 +54,11 @@ https://api.tasqinc.com/v1/<resource-name>
 **PUT**
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_put.png" alt="Tasq Icon" />
+
 **GET**
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get_id.png" alt="Tasq Icon" />
+
 **DELETE**
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_delete_id.png" alt="Tasq Icon" />
