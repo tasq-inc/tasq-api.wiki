@@ -17,8 +17,7 @@ https://api.tasqinc.com/v1/<resource-name>
 
 # Resources
 ### Authorization
-* **[Create auth token](https://github.com/tasq-inc/tasq-api/wiki/Authorization)**
-* **[Authorizing a request](https://github.com/tasq-inc/tasq-api/wiki/Authorization)**
+* **[Authentication & authorization](https://github.com/tasq-inc/tasq-api/wiki/Authorization)**
 
 ### Path
 * **[/responses](https://github.com/tasq-inc/tasq-api/wiki)**
