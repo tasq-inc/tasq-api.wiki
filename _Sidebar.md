@@ -2,7 +2,6 @@
 * **[Create an auth token](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[Authorizing a request](https://github.com/tasq-inc/tasq-api/wiki)**
 
-***
 
 * **[/responses](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/tasqs](https://github.com/tasq-inc/tasq-api/wiki)**
