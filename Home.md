@@ -1,4 +1,3 @@
-<br />
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/tasq_wiki_icon.png" alt="Tasq Icon" />
 
 <br />
