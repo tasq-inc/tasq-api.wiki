@@ -3,7 +3,7 @@
 <br />
 
 # tasq-api
-The Tasq REST API enables you to interact with Tasq programmatically. Use this API to build apps, script interactions with Tasq, or develop any other type of integration. This page documents the REST resources available in Tasq, including the HTTP response codes and example requests and responses.
+The Tasq REST API enables you to interact with Tasq programmatically. Use this API to build apps, script interactions with Tasq, or develop any other type of integration. This page documents the REST resources available in Tasq, including the HTTP response codes, example requests and responses.
 
 
 ## Version and URI
