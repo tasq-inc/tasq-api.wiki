@@ -30,7 +30,7 @@ https://api.tasqinc.com/v1/<resource-name>
 <br />
 
 ## Authentication and authorization
-You can create an API access token and use it in place of a password when performing operations over HTTPS with Tasq using the API
+You can create an API access token and use it in place of a password when performing operations over HTTPS with Tasq using the API.
 
 ### Creating a token
 1. Login to {OPERATOR}.tasqinc.com.
@@ -47,7 +47,7 @@ Please provide your API access token in the header for each REST request:
 <br />
 <br />
 
-## /responses
+# /responses
 
 <br />
 
@@ -65,7 +65,7 @@ Please provide your API access token in the header for each REST request:
 
 <br />
 
-### /responses/{id}
+## /responses/{id}
 
 <br />
 
@@ -85,7 +85,7 @@ Please provide your API access token in the header for each REST request:
 <br />
 <br />
 
-## /tasqs
+# /tasqs
 
 <br />
 
@@ -102,7 +102,7 @@ Please provide your API access token in the header for each REST request:
 
 <br />
 
-### /tasqs/{id}
+## /tasqs/{id}
 
 <br />
 
@@ -122,7 +122,7 @@ Please provide your API access token in the header for each REST request:
 <br />
 <br />
 
-## /tickets
+# /tickets
 
 <br />
 
@@ -140,7 +140,7 @@ Please provide your API access token in the header for each REST request:
 
 <br />
 
-### /tickets/{id}
+## /tickets/{id}
 
 <br />
 
@@ -160,7 +160,7 @@ Please provide your API access token in the header for each REST request:
 <br />
 <br />
 
-## /users
+# /users
 
 <br />
 
@@ -178,7 +178,7 @@ Please provide your API access token in the header for each REST request:
 
 <br />
 
-### /users/{user}
+## /users/{user}
 
 <br />
 
@@ -194,7 +194,7 @@ Please provide your API access token in the header for each REST request:
 <br />
 <br />
 
-## /workflows
+# /workflows
 
 <br />
 
@@ -212,7 +212,7 @@ Please provide your API access token in the header for each REST request:
 
 <br />
 
-### /workflows/{id}
+## /workflows/{id}
 
 <br />
 
