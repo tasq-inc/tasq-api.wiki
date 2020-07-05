@@ -15,11 +15,11 @@ https://api.tasqinc.com/v1/<resource-name>
 
 
 # Resources
-## Authorization
+### Authorization
 * **[Create an auth token](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[Authorizing a request](https://github.com/tasq-inc/tasq-api/wiki)**
 
-## Path
+### Path
 * **[/responses](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/tasqs](https://github.com/tasq-inc/tasq-api/wiki)**
 * **[/tickets](https://github.com/tasq-inc/tasq-api/wiki)**
