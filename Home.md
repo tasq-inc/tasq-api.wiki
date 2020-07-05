@@ -64,6 +64,7 @@ https://api.tasqinc.com/v1/<resource-name>
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_delete_id.png" alt="Tasq Icon" />
 
 <br />
+<br />
 
 ## /tasqs
 
@@ -98,6 +99,7 @@ https://api.tasqinc.com/v1/<resource-name>
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_delete_id.png" alt="Tasq Icon" />
 
+<br />
 <br />
 
 ## /tickets
@@ -135,6 +137,7 @@ https://api.tasqinc.com/v1/<resource-name>
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_put_id.png" alt="Tasq Icon" />
 
 <br />
+<br />
 
 ## /users
 
@@ -166,6 +169,7 @@ https://api.tasqinc.com/v1/<resource-name>
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_put_id.png" alt="Tasq Icon" />
 
+<br />
 <br />
 
 ## /workflows
