@@ -194,12 +194,12 @@ Response:
 ```
 {
     "username": "tasq@tasqinc.com",
-    "user_id": "8e69e0b9-4e2f-4b8b-97e4-2c107be4d99d",
+    "user_id": "1a2b3c4d-5e6f-7g8h-9i1j-2k3l4m5n6o7p",
     "accepting_tasqs": true,
     "teams": [
         "Team_1"
     ],
-    "user_phone_number": "+13035555555"
+    "user_phone_number": "+15555555555"
 }
 ```
 
