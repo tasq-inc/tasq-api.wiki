@@ -190,6 +190,17 @@ Please provide your API access token in the header for each REST request:
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get_id.png" alt="Tasq Icon" />
 
+Response:
+```{
+    "username": "tasq@tasqinc.com",
+    "user_id": "8e69e0b9-4e2f-4b8b-97e4-2c107be4d99d",
+    "accepting_tasqs": true,
+    "teams": [
+        "Team_1"
+    ],
+    "user_phone_number": "+13035555555"
+}```
+
 **PUT**
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_put_id.png" alt="Tasq Icon" />
