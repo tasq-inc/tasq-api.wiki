@@ -154,13 +154,81 @@ Mapping that details user response
 
 **PUT**
 
+<br />
+
+**id** _Required_
+
+The ID of your tasq
+
+***
+
+**mark_as_complete** _Optional_ 
+
+Whether to mark this tasq as complete (defaults to true)
+
+***
+
+**response_data** _Required_
+
+Mapping that details user response
+
+> **user_id** _Required_
+
+> Username of user who responded
+
+> **node_id** _Required_
+
+> Node ID of tasq
+
+> **user_response** _Required_
+
+> Details about the response
+
+> **selection** _Required_
+
+> > Valid values: YES, DONT_KNOW, NO, WAIT_AND_SEE, ACTON_TAKEN
+
+> > **corrected_state_change_date** _Optional_
+
+> > If setting a response for a State Change, and the selection is "NO", you may enter a correct state change date
+
+> > **selection_details** _Conditionally Required_
+
+> > Provide a reason for the state change
+
+> > **reason** _Optional_
+
+> > Valid Values include: Hole in tubing 
+
+
+<br />
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_put.png" alt="Tasq Icon" />
 
 **GET**
 
+<br />
+
+**id** _Required_
+
+The ID of your tasq
+
+***
+
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get_id.png" alt="Tasq Icon" />
 
 **DELETE**
+
+<br />
+
+**id** _Required_
+
+The ID of your tasq to delete
+
+***
+
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_delete_id.png" alt="Tasq Icon" />
 
@@ -172,14 +240,51 @@ Mapping that details user response
 
 <br />
 
+**team** _Optional_
+
+Show all tasqs by team
+
+***
+
+**username** _Optional_
+
+Show all tasqs by username
+
+***
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tasqs.png" alt="Tasq Icon" />
 <br />
 
 **POST**
 
+<br />
+
+**type** _Required_
+
+The type of tasq.  Valid values are state change, no comms, failure prediction, failure, down well, proactive, label
+
+***
+
+**node_id** _Required_
+
+The node id this tasq applies to
+
+***
+
+** assign_to_user** _Optional_
+
+Who this tasq should be assigned to
+
+***
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_post.png" alt="Tasq Icon" />
 
 **GET**
+
+<br />
+
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get.png" alt="Tasq Icon" />
 
@@ -192,13 +297,50 @@ Mapping that details user response
 
 **GET**
 
+<br />
+
+**id** _Required_
+
+ID of the tasq
+
+***
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get_id.png" alt="Tasq Icon" />
 
 **PUT**
 
+<br />
+
+**type** _Required_
+
+The type of tasq.  Valid values are state change, no comms, failure prediction, failure, down well, proactive, label
+
+***
+
+**node_id** _Required_
+
+The node id this tasq applies to
+
+***
+
+** assign_to_user** _Optional_
+
+Who this tasq should be assigned to
+
+***
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_put_id.png" alt="Tasq Icon" />
 
 **DELETE**
+
+<br />
+
+**id** _Required_
+
+ID of the tasq to delete
+
+***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_delete_id.png" alt="Tasq Icon" />
 
@@ -216,6 +358,45 @@ Mapping that details user response
 
 **POST**
 
+<br />
+
+**username** _Required_
+
+Username (user email) of the user submitting the ticket
+
+***
+
+**ticket_title** _Required_
+
+Custom title of the issue
+
+***
+
+**description** _Required_
+
+Detailed explanation of the issue
+
+***
+
+**issue_type** _Required_
+
+Type of ticket you are submitting.  Valid values are performance, data issue, functionality not working, request, current sprint, bug
+
+***
+
+**page** _Optional_
+
+The page affected by the issue
+
+***
+
+**operator** _Optional_
+
+The page affected by the issue
+
+***
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_post.png" alt="Tasq Icon" />
 
 **GET**
@@ -231,13 +412,74 @@ Mapping that details user response
 
 **GET**
 
+<br />
+
+**id** _Required_
+
+Id of the ticket
+
+***
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_get_id.png" alt="Tasq Icon" />
 
 **DELETE**
 
+<br />
+
+**id** _Required_
+
+Id of the ticket to delete
+
+***
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_delete_id.png" alt="Tasq Icon" />
 
 **PUT**
+
+<br />
+
+**id** _Required_
+
+Id of ticket to update
+
+***
+
+**username** _Optional_
+
+Username (user email) of the user submitting the ticket
+
+***
+
+**ticket_title** _Optional_
+
+Custom title of the issue
+
+***
+
+**description** _Optional_
+
+Detailed explanation of the issue
+
+***
+
+**issue_type** _Optional_
+
+Type of ticket you are submitting.  Valid values are performance, data issue, functionality not working, request, current sprint, bug
+
+***
+
+**page** _Optional_
+
+The page affected by the issue
+
+***
+
+**operator** _Optional_
+
+The page affected by the issue
+
+***
+
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_put_id.png" alt="Tasq Icon" />
 
@@ -255,6 +497,39 @@ Mapping that details user response
 
 **POST**
 
+<br />
+
+**user_email** _Required_
+
+This will become your username
+
+***
+
+**phone_number** _Required_
+
+Phone number must be in the following format: +15555555555
+
+***
+
+**roles** _Required_
+
+What role will this user take on.  Valid values include "NormalGroup","AdminGroup","Engineers","Automation","Testing","FieldOperator","Intervention","Maintenance","NormalGroup","Operators","Optimizer","SafetyCritical"
+
+***
+
+**team** _Optional_
+
+What team does this user belong to.  If team doesn't exist it will be created
+
+***
+
+**accepting_tasqs** _Optional_
+
+If this user is accepting tasqs, defaults to false
+
+***
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_post.png" alt="Tasq Icon" />
 
 **GET**
@@ -269,6 +544,14 @@ Mapping that details user response
 <br />
 
 **GET**
+
+<br />
+
+**username** _Required_
+
+The username (user email)
+
+***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get_id.png" alt="Tasq Icon" />
 
@@ -287,6 +570,40 @@ Example Response:
 
 **PUT**
 
+<br />
+
+**username** _Required_
+
+The username (user email)
+
+***
+
+**user_email** _Optional_
+
+This will become your username
+
+***
+
+**phone_number** _Optional_
+
+Phone number must be in the following format: +15555555555
+
+***
+
+**roles** _Optional_
+
+What role will this user take on.  Valid values include "NormalGroup","AdminGroup","Engineers","Automation","Testing","FieldOperator","Intervention","Maintenance","NormalGroup","Operators","Optimizer","SafetyCritical"
+
+***
+
+**team** _Optional_
+
+What team does this user belong to.  If team doesn't exist it will be created
+
+***
+
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_put_id.png" alt="Tasq Icon" />
 
 <br />
@@ -303,6 +620,28 @@ Example Response:
 
 **POST**
 
+<br />
+
+**username** _Required_
+
+Username (user email) creating the workflow
+
+***
+
+**settings** _Required_
+
+Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-api/wiki/Workflow-Payload-Structure for payload details
+
+***
+
+**settings** _Required_
+
+Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-api/wiki/Workflow-Payload-Structure for payload details
+
+***
+
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_post_fixed.png" alt="Tasq Icon" />
 
 **GET**
@@ -318,12 +657,55 @@ Example Response:
 
 **GET**
 
+<br />
+
+**id** _Required_
+
+Id of the workflow you want to retrieve
+
+***
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get_id.png" alt="Tasq Icon" />
 
 **PUT**
 
+<br />
+
+**id** _Required_
+
+ID of workflow to update
+
+***
+
+**username** _Required_
+
+Username (user email) creating the workflow
+
+***
+
+**settings** _Required_
+
+Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-api/wiki/Workflow-Payload-Structure for payload details
+
+***
+
+**settings** _Required_
+
+Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-api/wiki/Workflow-Payload-Structure for payload details
+
+***
+
+
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_put_id_fixed.png" alt="Tasq Icon" />
 
 **DELETE**
+
+<br />
+
+**id** _Required_
+
+Id of the workflow you want to delete
+
+***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_delete_id.png" alt="Tasq Icon" />
