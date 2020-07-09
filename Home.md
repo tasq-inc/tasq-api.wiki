@@ -114,21 +114,37 @@ Whether to mark this tasq as complete (defaults to true)
 ***
 
 **response_data** _Required_
+
 Mapping that details user response
+
 |__    **user_id** _Required_
+
        Username of user who responded
+
        **node_id** _Required_
+
        Node ID of tasq
+
        **user_response** _Required_
+
        Details about the response
+
        |__ **selection** _Required_
+
            Valid values: YES, DONT_KNOW, NO, WAIT_AND_SEE, ACTON_TAKEN
+
            **corrected_state_change_date** _Optional_
+
            If setting a response for a State Change, and the selection is "NO", you may enter a correct state change date
+
            **selection_details** _Conditionally Required_
+
            Provide a reason for the state change
+
            **reason** _Optional_
+
            Valid Values include: Hole in tubing 
+
 
 <br />
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_post.png" alt="Tasq Icon" />
