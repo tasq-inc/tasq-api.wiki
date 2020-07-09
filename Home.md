@@ -118,33 +118,33 @@ Whether to mark this tasq as complete (defaults to true)
 
 Mapping that details user response
 
-       **user_id** _Required_
+> **user_id** _Required_
 
-       Username of user who responded
+> Username of user who responded
 
-       **node_id** _Required_
+> **node_id** _Required_
 
-       Node ID of tasq
+> Node ID of tasq
 
-       **user_response** _Required_
+> **user_response** _Required_
 
-       Details about the response
+> Details about the response
 
-           **selection** _Required_
+> **selection** _Required_
 
-           Valid values: YES, DONT_KNOW, NO, WAIT_AND_SEE, ACTON_TAKEN
+> > Valid values: YES, DONT_KNOW, NO, WAIT_AND_SEE, ACTON_TAKEN
 
-           **corrected_state_change_date** _Optional_
+> > **corrected_state_change_date** _Optional_
 
-           If setting a response for a State Change, and the selection is "NO", you may enter a correct state change date
+> > If setting a response for a State Change, and the selection is "NO", you may enter a correct state change date
 
-           **selection_details** _Conditionally Required_
+> > **selection_details** _Conditionally Required_
 
-           Provide a reason for the state change
+> > Provide a reason for the state change
 
-           **reason** _Optional_
+> > **reason** _Optional_
 
-           Valid Values include: Hole in tubing 
+> > Valid Values include: Hole in tubing 
 
 
 <br />
