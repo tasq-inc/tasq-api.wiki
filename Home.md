@@ -60,7 +60,7 @@ Please provide your API access token in the header for each REST request:
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get.png" alt="Tasq Icon" />
 
-Response
+Example Response
 
 ```
 {
@@ -220,7 +220,7 @@ Response
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get_id.png" alt="Tasq Icon" />
 
-Response:
+Example Response:
 ```
 {
     "username": "tasq@tasqinc.com",
