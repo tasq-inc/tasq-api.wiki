@@ -669,11 +669,6 @@ Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-ap
 
 ***
 
-**settings** _Required_
-
-Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-api/wiki/Workflow-Payload-Structure for payload details
-
-***
 
 
 
@@ -728,11 +723,7 @@ Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-ap
 
 ***
 
-**settings** _Required_
 
-Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-api/wiki/Workflow-Payload-Structure for payload details
-
-***
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_put_id_fixed.png" alt="Tasq Icon" />
