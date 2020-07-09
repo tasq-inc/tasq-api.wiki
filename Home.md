@@ -65,7 +65,6 @@ _None_
 
 <br />
 
-***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get.png" alt="Tasq Icon" />
 
