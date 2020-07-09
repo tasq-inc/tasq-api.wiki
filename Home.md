@@ -104,12 +104,14 @@ Example Response
 **POST**
 <br />
 
-id Required
+**id** _Required_
+
 The ID of your tasq ID
 
 ***
 
-mark_as_complete Optional 
+**mark_as_complete** _Optional_ 
+
 Whether to mark this tasq as complete (defaults to true)
 
 ***
