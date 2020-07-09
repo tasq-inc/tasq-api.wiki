@@ -60,7 +60,8 @@ Please provide your API access token in the header for each REST request:
 <br />
 
 Parameters
-None
+
+_None_
 
 <br />
 
