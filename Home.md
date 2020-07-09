@@ -206,6 +206,7 @@ Mapping that details user response
 <br />
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_put.png" alt="Tasq Icon" />
+
 ***
 
 **GET**
@@ -220,6 +221,8 @@ The ID of your tasq
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get_id.png" alt="Tasq Icon" />
 
+***
+
 **DELETE**
 
 <br />
@@ -231,6 +234,7 @@ The ID of your tasq to delete
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_delete_id.png" alt="Tasq Icon" />
+
 ***
 
 <br />
@@ -241,18 +245,9 @@ The ID of your tasq to delete
 
 <br />
 
-**team** _Optional_
-
-Show all tasqs by team
-
-***
-
-**username** _Optional_
-
-Show all tasqs by username
-
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tasqs.png" alt="Tasq Icon" />
+
 ***
 <br />
 
@@ -279,11 +274,22 @@ Who this tasq should be assigned to
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_post.png" alt="Tasq Icon" />
+
 ***
 
 **GET**
 
 <br />
+
+**team** _Optional_
+
+Show all tasqs by team
+
+***
+
+**username** _Optional_
+
+Show all tasqs by username
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get.png" alt="Tasq Icon" />
@@ -355,6 +361,9 @@ ID of the tasq to delete
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tickets.png" alt="Tasq Icon" />
+
+***
+
 <br />
 
 **POST**
