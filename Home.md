@@ -152,6 +152,8 @@ Mapping that details user response
 <br />
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_post.png" alt="Tasq Icon" />
 
+***
+
 **PUT**
 
 <br />
