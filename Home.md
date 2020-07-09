@@ -53,6 +53,34 @@ Please provide your API access token in the header for each REST request:
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/endpoints_responses_thin_two.png" alt="Tasq Icon" />
+Response
+```
+{
+	"items": [{
+		"id": "1a2b3c4d-5e6f-7g8h-9i1j-2k3l4m5n6o7p",
+		"role": "Engineers",
+		"workflow_details_id": "5a2b3c4d-5e6f-7g8h-9i1j-2k3l4m5n6o7p",
+		"response_data": {
+			"user_id": "user@email.com",
+			"response_time": "2020-28-02T12:06:18",
+			"node_id": "WellName ABH",
+			"user_response": {
+				"selection_details": {
+					"reason": []
+				},
+				"selection": "DONT_KNOW"
+			}
+		},
+		"node_id": "WellName ABH",
+		"prediction_type": "Workflow",
+		"completed": true,
+		"actioned": false,
+		"labeled": true
+	   },
+	...
+     ]
+}
+```
 <br />
 
 **GET**
