@@ -53,6 +53,13 @@ Please provide your API access token in the header for each REST request:
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/endpoints_responses_thin_two.png" alt="Tasq Icon" />
+
+<br />
+
+**GET**
+
+<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get.png" alt="Tasq Icon" />
+
 Response
 
 ```
@@ -82,13 +89,6 @@ Response
      ]
 }
 ```
-
-<br />
-
-**GET**
-
-<img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get.png" alt="Tasq Icon" />
-
 <br />
 <br />
 
