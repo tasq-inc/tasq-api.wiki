@@ -69,6 +69,7 @@ _None_
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get.png" alt="Tasq Icon" />
 
 <br />
+<br />
 
 Example Response
 
@@ -159,7 +160,7 @@ Mapping that details user response
 
 <br />
 
-***
+
 
 ## PUT
 
@@ -216,7 +217,7 @@ Mapping that details user response
 
 <br />
 
-***
+
 
 ## GET
 
@@ -232,7 +233,7 @@ The ID of your tasq
 
 <br />
 
-***
+
 
 ## DELETE
 
@@ -248,7 +249,7 @@ The ID of your tasq to delete
 
 <br />
 
-***
+
 
 <br />
 <br />
@@ -261,7 +262,6 @@ The ID of your tasq to delete
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tasqs.png" alt="Tasq Icon" />
 
-***
 <br />
 
 ## POST
@@ -290,7 +290,6 @@ Who this tasq should be assigned to
 
 <br />
 
-***
 
 ## GET
 
@@ -329,7 +328,6 @@ ID of the tasq
 
 <br />
 
-***
 
 ## PUT
 
@@ -356,7 +354,6 @@ Who this tasq should be assigned to
 
 <br />
 
-***
 
 ## DELETE
 
@@ -383,7 +380,6 @@ ID of the tasq to delete
 
 <br />
 
-***
 
 <br />
 
@@ -430,7 +426,6 @@ The page affected by the issue
 
 <br />
 
-***
 
 ## GET
 
@@ -456,7 +451,6 @@ Id of the ticket
 
 <br />
 
-***
 
 ## DELETE
 
@@ -520,7 +514,6 @@ The page affected by the issue
 
 <br />
 
-***
 
 <br />
 <br />
@@ -571,7 +564,6 @@ If this user is accepting tasqs, defaults to false
 
 <br />
 
-***
 
 ## GET
 
@@ -596,7 +588,6 @@ The username (user email)
 
 <br />
 
-***
 
 Example Response:
 ```
@@ -648,7 +639,6 @@ What team does this user belong to.  If team doesn't exist it will be created
 
 <br />
 
-***
 
 <br />
 <br />
@@ -660,6 +650,7 @@ What team does this user belong to.  If team doesn't exist it will be created
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_workflows.png" alt="Tasq Icon" />
+
 <br />
 
 ## POST
