@@ -204,6 +204,7 @@ Mapping that details user response
 <br />
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_put.png" alt="Tasq Icon" />
+***
 
 **GET**
 
@@ -212,8 +213,6 @@ Mapping that details user response
 **id** _Required_
 
 The ID of your tasq
-
-***
 
 
 
@@ -227,10 +226,10 @@ The ID of your tasq
 
 The ID of your tasq to delete
 
-***
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_delete_id.png" alt="Tasq Icon" />
+***
 
 <br />
 <br />
@@ -250,10 +249,9 @@ Show all tasqs by team
 
 Show all tasqs by username
 
-***
-
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tasqs.png" alt="Tasq Icon" />
+***
 <br />
 
 **POST**
@@ -276,10 +274,10 @@ The node id this tasq applies to
 
 Who this tasq should be assigned to
 
-***
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_post.png" alt="Tasq Icon" />
+***
 
 **GET**
 
@@ -303,9 +301,10 @@ Who this tasq should be assigned to
 
 ID of the tasq
 
-***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get_id.png" alt="Tasq Icon" />
+
+***
 
 **PUT**
 
@@ -327,10 +326,10 @@ The node id this tasq applies to
 
 Who this tasq should be assigned to
 
-***
-
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_put_id.png" alt="Tasq Icon" />
+
+***
 
 **DELETE**
 
@@ -340,9 +339,9 @@ Who this tasq should be assigned to
 
 ID of the tasq to delete
 
-***
-
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_delete_id.png" alt="Tasq Icon" />
+
+***
 
 <br />
 <br />
@@ -394,10 +393,10 @@ The page affected by the issue
 
 The page affected by the issue
 
-***
-
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_post.png" alt="Tasq Icon" />
+
+***
 
 **GET**
 
@@ -418,9 +417,10 @@ The page affected by the issue
 
 Id of the ticket
 
-***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_get_id.png" alt="Tasq Icon" />
+
+***
 
 **DELETE**
 
@@ -430,9 +430,10 @@ Id of the ticket
 
 Id of the ticket to delete
 
-***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_delete_id.png" alt="Tasq Icon" />
+
+***
 
 **PUT**
 
@@ -478,10 +479,10 @@ The page affected by the issue
 
 The page affected by the issue
 
-***
-
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_put_id.png" alt="Tasq Icon" />
+
+***
 
 <br />
 <br />
@@ -527,10 +528,10 @@ What team does this user belong to.  If team doesn't exist it will be created
 
 If this user is accepting tasqs, defaults to false
 
-***
-
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_post.png" alt="Tasq Icon" />
+
+***
 
 **GET**
 
@@ -551,9 +552,9 @@ If this user is accepting tasqs, defaults to false
 
 The username (user email)
 
-***
-
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get_id.png" alt="Tasq Icon" />
+
+***
 
 Example Response:
 ```
@@ -600,11 +601,10 @@ What role will this user take on.  Valid values include "NormalGroup","AdminGrou
 
 What team does this user belong to.  If team doesn't exist it will be created
 
-***
-
-
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_put_id.png" alt="Tasq Icon" />
+
+***
 
 <br />
 <br />
