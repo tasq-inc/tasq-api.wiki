@@ -211,6 +211,10 @@ Accepted Values: "<USER_EMAIL>"
 
 ```
 {
+    "version": "1.0",
+    "well_source": [
+      "WellName 38A-89B"
+    ]
     "assign_to": {
       "assignment_type": "ROLE",
       "role": "Engineers"
@@ -243,9 +247,5 @@ Accepted Values: "<USER_EMAIL>"
         "type": "condition"
       }
     ],
-    "version": "1.0",
-    "well_source": [
-      "TAT 150-94-32D-29H"
-    ]
   }
 ```
