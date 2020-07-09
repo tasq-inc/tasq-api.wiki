@@ -56,7 +56,7 @@ Please provide your API access token in the header for each REST request:
 
 <br />
 
-**GET**
+## GET
 <br />
 Parameters
 None
@@ -97,11 +97,11 @@ Example Response
 <br />
 <br />
 
-## /responses/{id}
+# /responses/{id}
 
 <br />
 
-**POST**
+## POST
 <br />
 
 **id** _Required_
@@ -154,7 +154,7 @@ Mapping that details user response
 
 ***
 
-**PUT**
+## PUT
 
 <br />
 
@@ -209,7 +209,7 @@ Mapping that details user response
 
 ***
 
-**GET**
+## GET
 
 <br />
 
@@ -223,7 +223,7 @@ The ID of your tasq
 
 ***
 
-**DELETE**
+## DELETE
 
 <br />
 
@@ -251,7 +251,7 @@ The ID of your tasq to delete
 ***
 <br />
 
-**POST**
+## POST
 
 <br />
 
@@ -277,7 +277,7 @@ Who this tasq should be assigned to
 
 ***
 
-**GET**
+## GET
 
 <br />
 
@@ -297,11 +297,11 @@ Show all tasqs by username
 <br />
 <br />
 
-## /tasqs/{id}
+# /tasqs/{id}
 
 <br />
 
-**GET**
+## GET
 
 <br />
 
@@ -314,7 +314,7 @@ ID of the tasq
 
 ***
 
-**PUT**
+## PUT
 
 <br />
 
@@ -339,7 +339,7 @@ Who this tasq should be assigned to
 
 ***
 
-**DELETE**
+## DELETE
 
 <br />
 
@@ -366,7 +366,7 @@ ID of the tasq to delete
 
 <br />
 
-**POST**
+## POST
 
 <br />
 
@@ -409,18 +409,18 @@ The page affected by the issue
 
 ***
 
-**GET**
+## GET
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_get.png" alt="Tasq Icon" />
 
 <br />
 <br />
 
-## /tickets/{id}
+# /tickets/{id}
 
 <br />
 
-**GET**
+## GET
 
 <br />
 
@@ -433,7 +433,7 @@ Id of the ticket
 
 ***
 
-**DELETE**
+## DELETE
 
 <br />
 
@@ -446,7 +446,7 @@ Id of the ticket to delete
 
 ***
 
-**PUT**
+## PUT
 
 <br />
 
@@ -507,7 +507,7 @@ The page affected by the issue
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_users.png" alt="Tasq Icon" />
 <br />
 
-**POST**
+## POST
 
 <br />
 
@@ -544,18 +544,18 @@ If this user is accepting tasqs, defaults to false
 
 ***
 
-**GET**
+## GET
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get.png" alt="Tasq Icon" />
 
 <br />
 <br />
 
-## /users/{user}
+# /users/{user}
 
 <br />
 
-**GET**
+## GET
 
 <br />
 
@@ -580,7 +580,7 @@ Example Response:
 }
 ```
 
-**PUT**
+## PUT
 
 <br />
 
@@ -629,7 +629,7 @@ What team does this user belong to.  If team doesn't exist it will be created
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_workflows.png" alt="Tasq Icon" />
 <br />
 
-**POST**
+## POST
 
 <br />
 
@@ -655,18 +655,18 @@ Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-ap
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_post_fixed.png" alt="Tasq Icon" />
 
-**GET**
+## GET
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get.png" alt="Tasq Icon" />
 
 <br />
 <br />
 
-## /workflows/{id}
+# /workflows/{id}
 
 <br />
 
-**GET**
+## GET
 
 <br />
 
@@ -678,7 +678,7 @@ Id of the workflow you want to retrieve
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get_id.png" alt="Tasq Icon" />
 
-**PUT**
+## PUT
 
 <br />
 
@@ -709,7 +709,7 @@ Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-ap
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_put_id_fixed.png" alt="Tasq Icon" />
 
-**DELETE**
+## DELETE
 
 <br />
 
