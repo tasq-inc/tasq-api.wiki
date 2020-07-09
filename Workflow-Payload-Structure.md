@@ -88,7 +88,7 @@ The condition_definition key defines a specific condition that must met, and is 
 {
   “data_feed”
   “source”
-  conditional_operator
+  ”conditional_operator”
   “value”
   “from”
   “to”
