@@ -155,6 +155,8 @@ Mapping that details user response
 <br />
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_post.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## PUT
@@ -210,6 +212,8 @@ Mapping that details user response
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_put.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## GET
@@ -224,6 +228,8 @@ The ID of your tasq
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_get_id.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## DELETE
@@ -237,6 +243,8 @@ The ID of your tasq to delete
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_delete_id.png" alt="Tasq Icon" />
+
+<br />
 
 ***
 
@@ -278,6 +286,8 @@ Who this tasq should be assigned to
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_post.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## GET
@@ -315,6 +325,8 @@ ID of the tasq
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_get_id.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## PUT
@@ -340,6 +352,8 @@ Who this tasq should be assigned to
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tasqs_put_id.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## DELETE
@@ -364,6 +378,8 @@ ID of the tasq to delete
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/endpoints_tickets.png" alt="Tasq Icon" />
+
+<br />
 
 ***
 
@@ -410,6 +426,8 @@ The page affected by the issue
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_post.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## GET
@@ -433,6 +451,8 @@ Id of the ticket
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_get_id.png" alt="Tasq Icon" />
+
+<br />
 
 ***
 
@@ -496,6 +516,8 @@ The page affected by the issue
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/tickets_put_id.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 <br />
@@ -545,6 +567,8 @@ If this user is accepting tasqs, defaults to false
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_post.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 ## GET
@@ -567,6 +591,8 @@ If this user is accepting tasqs, defaults to false
 The username (user email)
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_get_id.png" alt="Tasq Icon" />
+
+<br />
 
 ***
 
@@ -618,6 +644,8 @@ What team does this user belong to.  If team doesn't exist it will be created
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/users_put_id.png" alt="Tasq Icon" />
 
+<br />
+
 ***
 
 <br />
@@ -658,6 +686,8 @@ Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-ap
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_post_fixed.png" alt="Tasq Icon" />
 
+<br />
+
 ## GET
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get.png" alt="Tasq Icon" />
@@ -680,6 +710,8 @@ Id of the workflow you want to retrieve
 ***
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_get_id.png" alt="Tasq Icon" />
+
+<br />
 
 ## PUT
 
@@ -711,6 +743,8 @@ Settings specifying workflow criteria.  View https://github.com/tasq-inc/tasq-ap
 
 
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/workflows_put_id_fixed.png" alt="Tasq Icon" />
+
+<br />
 
 ## DELETE
 
