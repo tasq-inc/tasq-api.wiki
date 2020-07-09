@@ -108,7 +108,7 @@ Example Response
 
 **id** _Required_
 
-The ID of your tasq ID
+The ID of your tasq
 
 ***
 
@@ -155,6 +155,32 @@ Mapping that details user response
 <img src="https://tasq-email-images.s3.us-east-2.amazonaws.com/public_api/responses_post.png" alt="Tasq Icon" />
 
 <br />
+
+Example Response:
+```
+{
+    "id": "db1aa4a6-cfae-4a85-a18a-ea21a8a6b006",
+    "status": 200,
+    "error": false,
+    "error_msg": "Success",
+    "mark_as_complete": true,
+    "response_data": {
+        "node_id": "Test",
+        "response_time": "2020-08-10T10:00:00",
+        "user_id": "user@email.com",
+        "user_response": {
+            "corrected_state_change_date": "2020-08-10T10:00:000Z",
+            "selection": "YES",
+            "selection_details": {
+                "reason": [
+                    "Pump Fillage"
+                ]
+            }
+        }
+    }
+}
+```
+
 <br />
 
 # /responses/{id}
