@@ -267,7 +267,7 @@ The node id this tasq applies to
 
 ***
 
-** assign_to_user** _Optional_
+**assign_to_user** _Optional_
 
 Who this tasq should be assigned to
 
@@ -330,7 +330,7 @@ The node id this tasq applies to
 
 ***
 
-** assign_to_user** _Optional_
+**assign_to_user** _Optional_
 
 Who this tasq should be assigned to
 
