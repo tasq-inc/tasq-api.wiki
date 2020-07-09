@@ -9,74 +9,37 @@ Quick links:
 
 ```
 {
-  "well_source": "ALL" | ["NODE_1", "NODE_2", ... ],
-  "condition_group_definition": {
-    "condition_group_operator": "AND" | "OR",
-    "condition_groups": [
+  "Settings": {
+    "version": "1.0",
+    "well_source": "ALL" | ["NODE_1", "NODE_2", ... ],
+    "assign_to": {
+      "assignment_type": "INDIVIDUAL" | "TEAM" | "ROUTE" | "ALL",
+      "team_name": "<NAME_OF_TEAM>",
+      "individual": "<USERNAME>",
+      "route": "<ROUTE_ID>"
+    },
+    "conditions": [
       {
-        "condition_group_definition": {
-          "condition_group_operator": "AND" | "OR",
-          "condition_groups": [
-            {
-              "condition_definition": {
-                "data_feed": "TASQ_PREDICTION" | "SIGNAL" | "DAILY_VALUE" | "SETPOINT" | "CONFIGURATION" | "EOT"
-                "source": String, # See "source" details below
-                "conditional_operator": "EQUAL_TO" | "NOT_EQUAL_TO" | “GREATER_THAN” | “LESS_THAN” | "GREATER_THAN_EQUAL_TO" | "LESS_THAN_EQUAL_TO" | "EXISTS" | "NOT_EXISTS"
-                "operational_modifier": Mean | Diff | STD Dev | IQR | Variability | ValueChangePrior | ValueChangeAfter | ValueChangeDifference | ValueRateOfChange # Optional
-                "value": Float | Integer | Boolean | String (i.e. "STATE_CHANGE", "FAILURE", etc)
-                "window": <DURATION_INTEGER> <"Hour" | "Day" | "Week" | "Month" | "Year">  # Optional, ex. "2 Days"
-              },
-              "reoccurring_condition": {
-                "reoccurring": Integer,
-                "duration": Integer,
-                "rate": "HOUR" | "DAY" | "WEEK" | "MONTH" | "YEAR"
-              }
-            },
-            {
-              "condition_definition": {
-                ...
-              },
-              "reoccurring_condition": null
-            }
-          ]
+        "condition_definition": {
+          "data_feed": "TASQ_PREDICTION" | "SIGNAL" | "DAILY_VALUE" | "SETPOINT" | "CONFIGURATION" | "EOT"
+          "source": String, # See "source" details below
+          "conditional_operator": "EQUAL_TO" | "NOT_EQUAL_TO" | “GREATER_THAN” | “LESS_THAN” | "GREATER_THAN_EQUAL_TO" | "LESS_THAN_EQUAL_TO" | "EXISTS" | "NOT_EXISTS"
+          "operational_modifier": Mean | Diff | STD Dev | IQR | Variability | ValueChangePrior | ValueChangeAfter | ValueChangeDifference | ValueRateOfChange # Optional
+          "value": Float | Integer | Boolean | String (i.e. "STATE_CHANGE", "FAILURE", etc)
+          "window": <DURATION_INTEGER> <"Hour" | "Day" | "Week" | "Month" | "Year">  # Optional, ex. "2 Days"
+        },
+        "reoccurring_condition": {
+          "reoccurring": Integer,
+          "duration": Integer,
+          "rate": "HOUR" | "DAY" | "WEEK" | "MONTH" | "YEAR"
         }
       },
       {
-        "condition_group_definition": {
-          "condition_group_operator": "AND" | "OR",
-          "condition_groups": [
-            {
-              "condition_definition": {
-                ...
-              },
-              "reoccurring_condition": null
-            },
-            {
-              "condition_group_definition": {
-                "condition_group_operator": "AND" | "OR",
-                "condition_groups": [
-                  {
-                    "condition_definition": {
-                      ...
-                    },
-                    "reoccurring_condition": {
-                      ...
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      }
+        "type": "condition_operator",
+        "value": "AND" | "OR",
+      },
     ]
   },
-  "assign_to": {
-    "assignment_type": "INDIVIDUAL" | "TEAM" | "ROUTE" | "ALL",
-    "team_name": "<NAME_OF_TEAM>",
-    "individual": "<USERNAME>",
-    "route": "<ROUTE_ID>"
-  }
 }
 ```
 
@@ -106,23 +69,6 @@ Description: For the wells listed above, one or more must meet the conditions bu
 { condition }
 AND | OR
 { condition }
-AND | OR
-{ condition }
-...
-```
-
-Each `{ condition }` may contain a nested condition, which equates to parentheses in a standard query
-```
-{ condition }
-AND | OR
-{
-    	{ nested_condition }
-    	AND | OR
-    	{ nested_condition }
-    	AND | OR
-    	{ nested_condition }
-    	...
-}
 AND | OR
 { condition }
 ...
@@ -263,111 +209,43 @@ Accepted Values: "<USER_EMAIL>"
 
 ## Example
 
-Take the following statement
-*(this query doesn't make much sense...
-but hopefully helps show how things can be structured)*:
-
-```
-Send a tasq to TEAM_1 if any well reports a ((peak load state change that has occurred 3 times within 20 hours) OR (min load state change that has occurred twice in 4 days) OR (a plunger failure occurred)) OR (the mean fillage for the last 3 days is greater than 10 OR ((fillage has a value change of 2 to 10 AND reoccurs 3 times in 20 days) AND (peak load has a value change from 4 to 14)))
-```
-Would be written to the backend the following way
 ```
 {
-  "well_source": "ALL",
-  "condition_group_definition": {
-    "condition_group_operator": "OR",
-    "condition_groups": [
+    "assign_to": {
+      "assignment_type": "ROLE",
+      "role": "Engineers"
+    },
+    "conditions": [
       {
         "condition_group_definition": {
-          "condition_group_operator": "OR",
-          "condition_groups": [
-            {
-              "condition_definition": {
-                "data_feed": "TASQ_PREDICTION",
-                "source": "PEAK_LOAD",
-                "conditional_operator": "EQUAL_TO",
-                "value": "STATE_CHANGE"
-              },
-              "reoccurring_condition": {
-                "reoccurring": 3,
-                "duration": 20,
-                "rate": "HOUR"
-              }
-            },
-            {
-              "condition_definition": {
-                "data_feed": "TASQ_PREDICTION",
-                "source": "MIN_LOAD",
-                "conditional_operator": "EQUAL_TO",
-                "value": "STATE_CHANGE"
-              },
-              "reoccurring_condition": {
-                "reoccurring": 2,
-                "duration": 4,
-                "rate": "DAYS"
-              }
-            },
-            {
-              "condition_definition": {
-                "data_feed": "TASQ_PREDICTION",
-                "source": "PLUNGER",
-                "conditional_operator": "EQUAL_TO",
-                "value": "FAILURE"
-              },
-              "reoccurring_condition" null
-            }
-          ]
-        }
+          "conditional_operator": "GREATER_THAN",
+          "data_feed": "SIGNAL",
+          "operational_modifier": "",
+          "source": "PEAK_LOAD",
+          "value": "20000",
+          "window": "48 hours"
+        },
+        "type": "condition"
+      },
+      {
+        "type": "condition_operator",
+        "value": "AND"
       },
       {
         "condition_group_definition": {
-          "condition_group_operator": "OR",
-          "condition_groups": [
-            {
-              "condition_definition": {
-                "data_feed": "SIGNALS",
-                "source": "FILLAGE",
-                "conditional_operator": "GREATER_THAN",
-                "operational_modifier": "Mean",
-                "value": 10,
-                "window": 3 Days
-              },
-              "reoccurring_condition": null
-            },
-            {
-              "condition_group_definition": {
-                "condition_group_operator": null,
-                "condition_groups": [
-                  {
-                    "condition_definition": {
-                      "data_feed": "SIGNALS",
-                      "source": "FILLAGE",
-                      "conditional_operator": "ValueChangePrior",
-                      "value": 2,
-                      "window": 4 Days
-                    }
-                  },
-                  {
-                    "condition_definition": {
-                      "data_feed": "SIGNALS",
-                      "source": "FILLAGE",
-                      "conditional_operator": "ValueChangeAfter",
-                      "value": 10,
-                      "window": 4 Days
-                    },
-                    "reoccurring_condition": null
-                  }
-                ]
-              }
-            }
-          ]
-        }
+          "conditional_operator": "GREATER_THAN",
+          "data_feed": "EVENT",
+          "operational_modifier": "",
+          "source": "MALFUNCTION_SETPOINT",
+          "value": "20000",
+          "window": "48 hours"
+        },
+        "type": "condition"
       }
+    ],
+    "version": "1.0",
+    "well_source": [
+      "TAT 150-94-32D-29H"
     ]
-  },
-  "assign_to": {
-    "assignment_type": "TEAM",
-    "team_name": "TEAM_1"
   }
-}
 ```
