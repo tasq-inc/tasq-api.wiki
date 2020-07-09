@@ -103,6 +103,7 @@ Example Response
 
 **POST**
 <br />
+
 id Required
 The ID of your tasq ID
 
@@ -117,7 +118,7 @@ Whether to mark this tasq as complete (defaults to true)
 
 Mapping that details user response
 
-|__    **user_id** _Required_
+       **user_id** _Required_
 
        Username of user who responded
 
@@ -129,7 +130,7 @@ Mapping that details user response
 
        Details about the response
 
-       |__ **selection** _Required_
+           **selection** _Required_
 
            Valid values: YES, DONT_KNOW, NO, WAIT_AND_SEE, ACTON_TAKEN
 
